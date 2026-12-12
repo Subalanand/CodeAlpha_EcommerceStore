@@ -30,6 +30,7 @@ Authentication & Security: JSON Web Tokens (jsonwebtoken), bcryptjs, dotenv, cor
 CodeAlpha_EcommerceStore/
 
 ├── models/
+
 │   ├── User.js          # Mongoose schema for registered users
 
 │   ├── Product.js       # Mongoose schema for store products
