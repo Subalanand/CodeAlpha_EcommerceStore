@@ -6,11 +6,17 @@ NOVA is a modern, full-stack e-commerce web application built as Task 1 for the 
 ✨ Features
 
 Editorial Storefront & Product Catalog: Browse curated products with clean responsive cards, pricing, and descriptions.
+
 Category Filtering & Live Search: Filter products across multiple categories and search items in real time.
+
 Product Details View: Inspect detailed product specifications, categories, and high-resolution imagery.
+
 Dynamic Shopping Cart: Add or remove items, adjust quantities, persist cart state in localStorage, and view live subtotal calculations.
+
 User Authentication: Secure user registration and login using bcryptjs password hashing and JSON Web Tokens (JWT).
+
 Order Processing & History: Authenticated users can enter shipping details, place orders, and view past orders in the My Orders dashboard.
+
 Auto-Seeding Database: Automatically populates sample products on initial startup if the MongoDB collection is empty.
 
 🛠️ Tech Stack
@@ -25,15 +31,25 @@ CodeAlpha_EcommerceStore/
 
 ├── models/
 │   ├── User.js          # Mongoose schema for registered users
+
 │   ├── Product.js       # Mongoose schema for store products
+
 │   └── Order.js         # Mongoose schema for customer orders
+
 ├── public/
+
 │   ├── index.html       # Main storefront UI & modals
+
 │   ├── style.css        # Responsive editorial styling
+
 │   └── app.js           # Client-side state, cart logic & API integration
+
 ├── .env                 # Environment variables (not tracked in Git)
+
 ├── .gitignore           # Ignored files and folders
+
 ├── package.json         # Project dependencies and scripts
+
 └── server.js            # Express server, middleware & REST API routes
 
 🚀 Step-by-Step Installation & Setup
