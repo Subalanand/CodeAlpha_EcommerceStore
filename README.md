@@ -4,6 +4,7 @@ License Node.js Express.js MongoDB
 NOVA is a modern, full-stack e-commerce web application built as Task 1 for the CodeAlpha Full Stack Development Internship. It features a clean editorial storefront, live search and category filtering, dynamic shopping cart management, JWT-based user authentication, and full order processing backed by MongoDB.
 
 ✨ Features
+
 Editorial Storefront & Product Catalog: Browse curated products with clean responsive cards, pricing, and descriptions.
 Category Filtering & Live Search: Filter products across multiple categories and search items in real time.
 Product Details View: Inspect detailed product specifications, categories, and high-resolution imagery.
@@ -16,6 +17,7 @@ Frontend: HTML5, CSS3, Vanilla JavaScript (ES6+)
 Backend: Node.js, Express.js
 Database: MongoDB & Mongoose ODM
 Authentication & Security: JSON Web Tokens (jsonwebtoken), bcryptjs, dotenv, cors
+
 📂 Project Structure
 CodeAlpha_EcommerceStore/
 ├── models/
@@ -30,6 +32,7 @@ CodeAlpha_EcommerceStore/
 ├── .gitignore           # Ignored files and folders
 ├── package.json         # Project dependencies and scripts
 └── server.js            # Express server, middleware & REST API routes
+
 🚀 Step-by-Step Installation & Setup
 1. Prerequisites
 Make sure you have the following installed on your machine:
