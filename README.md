@@ -12,6 +12,7 @@ Dynamic Shopping Cart: Add or remove items, adjust quantities, persist cart stat
 User Authentication: Secure user registration and login using bcryptjs password hashing and JSON Web Tokens (JWT).
 Order Processing & History: Authenticated users can enter shipping details, place orders, and view past orders in the My Orders dashboard.
 Auto-Seeding Database: Automatically populates sample products on initial startup if the MongoDB collection is empty.
+
 🛠️ Tech Stack
 Frontend: HTML5, CSS3, Vanilla JavaScript (ES6+)
 Backend: Node.js, Express.js
@@ -19,7 +20,9 @@ Database: MongoDB & Mongoose ODM
 Authentication & Security: JSON Web Tokens (jsonwebtoken), bcryptjs, dotenv, cors
 
 📂 Project Structure
+
 CodeAlpha_EcommerceStore/
+
 ├── models/
 │   ├── User.js          # Mongoose schema for registered users
 │   ├── Product.js       # Mongoose schema for store products
